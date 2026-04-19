@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m project_01_direct_query.query)",
+      "Bash(pip install:*)"
+    ]
+  }
+}

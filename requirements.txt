@@ -1,0 +1,11 @@
+mysql-connector-python
+anthropic
+fastapi
+uvicorn
+requests
+python-dotenv
+langchain
+langchain-anthropic
+langchain-community
+langgraph
+tiktoken
